@@ -2,5 +2,5 @@
 	"@metadata": {
 		"authors": []
 	},
-	"faqelement-desc": "Renders FAQ question-and-answer sections and injects [[mw:Schema.org|FAQPage]] JSON-LD structured data into the page head."
+	"faqelement-desc": "Adds questions and answers that readers can open and close, singly or in groups with a title."
 }
